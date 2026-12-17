@@ -71,8 +71,8 @@ visitor@github:~$ cat ./about_me.txt
 |---------|-------------|-------|
 | [**⬡ sih_chat**](https://github.com/sudhanshuraj13/sih_chat) | RAG chatbot for Smart India Hackathon problem statements, metadata filtering. Live at [sihchatbot-kappa.vercel.app](https://sihchatbot-kappa.vercel.app) | `TypeScript` `RAG` `LangChain` |
 | [**⬡ A.R.G.U.S**](https://github.com/sudhanshuraj13/A.R.G.U.S) | Agentic browser automation engine — LangGraph state loops with a RiskClassifier safety layer for high-risk actions | `TypeScript` `LangGraph` |
-| [**⬡ hr-workflow-designer**](https://github.com/sudhanshuraj13/hr-workflow-designer) | Visual tool for designing and automating HR process workflows | `TypeScript` |
-| [**⬡ Edu-filter**](https://github.com/sudhanshuraj13/Edu-filter) | AI agent that filters distracting content to keep YouTube study sessions focused | `JavaScript` |
+| [**⬡ apex-engineering**](https://github.com/sudhanshuraj13/apex-engineering) | LLM coding harness — L1/L2/L3 memory caching, AST-based context slicing, and SAST skill compilation with 98.6% context reduction and 12/12 tests passed | `Python LLM Agents` |
+| [**⬡ NextGen_ATS**](https://github.com/sudhanshuraj13/NextGen_ATS) | Open Source ATS scanning system better than major ATS platform right now in the market. | `JavaScript` | `Laya` |
 | [**⬡ portfolio**](https://github.com/sudhanshuraj13/portfolio) | Personal portfolio — [sudhanshuraj.vercel.app](https://sudhanshuraj.vercel.app) | `TypeScript` |
 
 <sub>⭐ live stats: </sub>
